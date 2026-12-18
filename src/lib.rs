@@ -23,6 +23,7 @@ pub mod logger;
 pub mod mbr;
 pub mod modules;
 pub mod net;
+pub mod oci;
 pub mod oem;
 pub mod partition_table;
 pub mod probe;
